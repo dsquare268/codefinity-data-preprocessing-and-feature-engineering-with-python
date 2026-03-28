@@ -8,7 +8,7 @@ data = sns.load_dataset("titanic")
 data["age"].fillna(data["age"].mean(), inplace=True)
 
 # 3. Fill missing categorical values in 'embarked' with the mode
-data["embarked"].fillna(data["embarked"].mode, inplace=True)
+data["embarked"].fillna(data["embarked"].mode(), inplace=True)
 
 # 4. Remove duplicates
 duplicates = data.duplicated()
